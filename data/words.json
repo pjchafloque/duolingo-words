@@ -1,13 +1,79 @@
 {
  "version": 1,
  "current": "fr-es",
- "updated": "2026-11-15T18:15:39Z",
+ "updated": "2026-11-25T18:33:25Z",
  "courses": {
   "fr-es": {
    "learning": "fr",
    "from": "es",
    "name": "French",
    "words": [
+    {
+     "text": "est",
+     "translations": [
+      "es",
+      "está"
+     ],
+     "audio": "https://d1vq87e9lcf771.cloudfront.net/beafr/878a35a874ca5ef63f6af2af92a1a0a4",
+     "added": "2026-11-25T18:33:25Z",
+     "seq": 53,
+     "pron": "e",
+     "ipa": "ˈɛ",
+     "pron_v": 2,
+     "pron_src": "auto"
+    },
+    {
+     "text": "bien sûr",
+     "translations": [
+      "por supuesto"
+     ],
+     "audio": "https://d1vq87e9lcf771.cloudfront.net/beafr/66cce2dfe101546991db2f8f8fc815e1",
+     "added": "2026-11-25T18:33:25Z",
+     "seq": 52,
+     "pron": "bien sür",
+     "ipa": "bjˈɛ̃ sˈyːʁ",
+     "pron_v": 2,
+     "pron_src": "auto"
+    },
+    {
+     "text": "il",
+     "translations": [
+      "él"
+     ],
+     "audio": "https://d1vq87e9lcf771.cloudfront.net/beafr/403f095dcdbe8c6a7fc9c63809220fe0",
+     "added": "2026-11-25T18:33:25Z",
+     "seq": 51,
+     "pron": "il",
+     "ipa": "ˈil",
+     "pron_v": 2,
+     "pron_src": "auto"
+    },
+    {
+     "text": "méchant",
+     "translations": [
+      "malvado"
+     ],
+     "audio": "https://d1vq87e9lcf771.cloudfront.net/beafr/8fb6cea0f9f493afd04b8453785984dd",
+     "added": "2026-11-25T18:33:25Z",
+     "seq": 50,
+     "pron": "meshán",
+     "ipa": "meʃˈɑ̃",
+     "pron_v": 2,
+     "pron_src": "auto"
+    },
+    {
+     "text": "amusant",
+     "translations": [
+      "divertido"
+     ],
+     "audio": "https://d1vq87e9lcf771.cloudfront.net/beafr/d94ee8e8aeb09801d5ac6a19f6da3aa7",
+     "added": "2026-11-25T18:33:25Z",
+     "seq": 49,
+     "pron": "amüzán",
+     "ipa": "amyzˈɑ̃",
+     "pron_v": 2,
+     "pron_src": "auto"
+    },
     {
      "text": "il vient",
      "translations": [
@@ -663,9 +729,9 @@
     }
    ],
    "dropped": {},
-   "duolingo_total": 48,
-   "count": 48,
-   "updated": "2026-11-15T18:15:39Z"
+   "duolingo_total": 53,
+   "count": 53,
+   "updated": "2026-11-25T18:33:25Z"
   },
   "pt-es": {
    "learning": "pt",

@@ -1,13 +1,65 @@
 {
  "version": 1,
  "current": "fr-es",
- "updated": "2026-11-25T18:33:25Z",
+ "updated": "2026-11-27T22:54:43Z",
  "courses": {
   "fr-es": {
    "learning": "fr",
    "from": "es",
    "name": "French",
    "words": [
+    {
+     "text": "très",
+     "translations": [
+      "muy"
+     ],
+     "audio": "https://d1vq87e9lcf771.cloudfront.net/beafr/026f0aea1707d74337a189d9d38fcdb8",
+     "added": "2026-11-27T22:54:43Z",
+     "seq": 57,
+     "pron": "tre",
+     "ipa": "tʁˈɛ",
+     "pron_v": 2,
+     "pron_src": "auto"
+    },
+    {
+     "text": "ma nièce",
+     "translations": [
+      "mi sobrina"
+     ],
+     "audio": "https://d1vq87e9lcf771.cloudfront.net/beafr/8e7c85bd1b2c9130735121667c5eab85",
+     "added": "2026-11-27T22:54:43Z",
+     "seq": 56,
+     "pron": "ma nies",
+     "ipa": "ma- njˈɛs",
+     "pron_v": 2,
+     "pron_src": "auto"
+    },
+    {
+     "text": "ma sœur",
+     "translations": [
+      "mi hermana"
+     ],
+     "audio": "https://d1vq87e9lcf771.cloudfront.net/beafr/d34b3bb2ac1ea386401516eb9eeb0f92",
+     "added": "2026-11-27T22:54:43Z",
+     "seq": 55,
+     "pron": "ma sör",
+     "ipa": "ma- sˈœʁ",
+     "pron_v": 2,
+     "pron_src": "auto"
+    },
+    {
+     "text": "elle",
+     "translations": [
+      "ella"
+     ],
+     "audio": "https://d1vq87e9lcf771.cloudfront.net/beafr/14c5db282721db21a1ec531e1cd7c7e7",
+     "added": "2026-11-27T22:54:43Z",
+     "seq": 54,
+     "pron": "el",
+     "ipa": "ˈɛl",
+     "pron_v": 2,
+     "pron_src": "auto"
+    },
     {
      "text": "est",
      "translations": [
@@ -729,9 +781,9 @@
     }
    ],
    "dropped": {},
-   "duolingo_total": 53,
-   "count": 53,
-   "updated": "2026-11-25T18:33:25Z"
+   "duolingo_total": 57,
+   "count": 57,
+   "updated": "2026-11-27T22:54:43Z"
   },
   "pt-es": {
    "learning": "pt",
